@@ -1,0 +1,13 @@
+date,event_type,document_ref,units,invoice_unit_price,freight_charge,linked_document,notes
+2025-03-02,sale_despatch,INV-5013,160,,,,
+2025-03-04,goods_receipt,PO-1007,420,12.20,210.00,,freight invoiced by carrier; see policy on landed cost
+2025-03-06,sale_despatch,INV-5014,230,,,,
+2025-03-09,customer_return,CR-027,50,,,INV-5012,units inspected and restocked as saleable
+2025-03-11,sale_despatch,INV-5015,180,,,,
+2025-03-13,goods_receipt,PO-1008,360,12.60,216.00,,freight invoiced by carrier; see policy on landed cost
+2025-03-16,return_to_supplier,RTS-030,60,,,PO-1007,defective units from receipt PO-1007; credit note requested
+2025-03-18,sale_despatch,INV-5016,250,,,,
+2025-03-21,sale_despatch,INV-5017,140,,,,
+2025-03-24,customer_return,CR-033,36,,,INV-5014,units inspected and restocked as saleable
+2025-03-26,goods_receipt,PO-1009,300,13.10,180.00,,freight invoiced by carrier; see policy on landed cost
+2025-03-28,sale_despatch,INV-5018,200,,,,
